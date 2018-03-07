@@ -8,7 +8,7 @@
 
 ## Index:
 
-1. 
-2.
-3.
+1. [Introduction](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Introduction)
+2. [Meetings](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Meetings)
+3. [Changelog](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Changelog)
 
