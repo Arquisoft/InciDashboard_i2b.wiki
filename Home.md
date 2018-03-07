@@ -1,5 +1,11 @@
 # Welcome to the InciDashboard_i2b wiki!
 
+2018 Team Members
+
+* Pablo González Balbuena (@pbalbuena)
+* Jaime Fernández Martínez (@uo251119)
+* Sergio Faya Fernández (@SergioFaya)
+
 ## Index:
 
 1. 
