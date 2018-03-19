@@ -7,9 +7,9 @@
 * Example of user stories with cucumber/selenium [here](https://github.com/arquisoft/bddexample)
 * To run: Maven -> Run as -> Maven test
 
-## 06/03/2018
+## 05/03/2018
 
-* Explanation of the model by @SergioFaya
+* Explanation of the MVC by @SergioFaya
 
 ## 07/03/2018
 
