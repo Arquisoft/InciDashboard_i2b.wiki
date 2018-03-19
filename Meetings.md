@@ -4,14 +4,14 @@
 
 * Fixed login screen.
 * Create some user stories for next deliverable. (4 or 5 lines each)
-`AS         role
+``AS         role
 I WANT     feature
 SO THAT    benefit
 
 GIVEN      ...
 AND        ...
 WHEN       ...
-THEN       ...`
+THEN       ...``
 * Example of user stories with cucumber/selenium [here](https://github.com/arquisoft/bddexample)
 
 ## 06/03/2018
