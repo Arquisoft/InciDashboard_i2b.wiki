@@ -5,6 +5,7 @@
 * Fixed login screen.
 * Create some user stories for next deliverable. (4 or 5 lines each)
 * Example of user stories with cucumber/selenium [here](https://github.com/arquisoft/bddexample)
+* To run: Maven -> Run as -> Maven test
 
 ## 06/03/2018
 
