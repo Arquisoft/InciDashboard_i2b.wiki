@@ -11,4 +11,4 @@
 1. [Introduction](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Introduction)
 2. [Meetings](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Meetings)
 3. [Changelog](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Changelog)
-
+4. [Accesing API keys](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Accessing-Api-Keys)
