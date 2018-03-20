@@ -6,3 +6,5 @@ The api key is stored in the configuration file and will be inserted by thymelea
 api.key.map = AIzaSyAeN23rfAUlKlCk4xjiFV7waULxBJ1j370
 api.key.geochart = AIzaSyAeN23rfAUlKlCk4xjiFV7waULxBJ1j370
 ```
+
+[Return home ](https://github.com/Arquisoft/InciDashboard_i2b/wiki/)
