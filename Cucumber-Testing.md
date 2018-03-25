@@ -32,7 +32,7 @@ Although we could also use the dependencies for the anotated methods
 </dependency>
 
 The following expression is an example of a cucumber test made with lambda expressions.
-`
+
 package foo;
 
 import cucumber.api.java8.En;
@@ -44,6 +44,6 @@ public class MyStepdefs implements En {
         });
     }
 }
-`
+
 
 
