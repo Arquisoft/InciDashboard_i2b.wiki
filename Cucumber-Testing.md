@@ -15,10 +15,10 @@ And that's what we will use.
 
 We will also need the dependencies for lambda expressions
 
-<dependency>
-    <groupId>io.cucumber</groupId>
-    <artifactId>cucumber-java8</artifactId>
-    <version>2.3.1</version>
+`<dependency>`
+`   <groupId>io.cucumber</groupId>`
+ `` <artifactId>cucumber-java8</artifactId>``
+``  <version>2.3.1</version>``
     <scope>test</scope>
 </dependency>
 
