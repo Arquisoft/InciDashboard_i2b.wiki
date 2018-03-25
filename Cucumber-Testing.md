@@ -15,7 +15,12 @@ And that's what we will use.
 
 We will also need the dependencies for lambda expressions
 
-`<dependency>`<groupId>io.cucumber</groupId>` <artifactId>cucumber-java8</artifactId><version>2.3.1</version><scope>test</scope></dependency>`
+`<dependency>
+<groupId>io.cucumber</groupId>
+<artifactId>cucumber-java8</artifactId>
+<version>2.3.1</version>
+<scope>test</scope>
+</dependency>`
 
 Although we could also use the dependencies for the anotated methods
 
