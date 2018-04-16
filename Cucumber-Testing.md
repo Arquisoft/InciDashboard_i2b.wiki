@@ -15,6 +15,13 @@ And that's what we will use.
 
 Find all the information [here.](https://cucumber.io/docs/reference/jvm#java)
 
+## Files needed
+
+To operate and test with cucumber you will need to create files with extension .feature
+Additionally, you need java classes that address those files and detail how to test them.
+
+For that, it will be of use to install a special editor that you can find searching "Cucumber" in the Eclipse Marketplace.
+
 # User Stories
 
 ## User story 1
