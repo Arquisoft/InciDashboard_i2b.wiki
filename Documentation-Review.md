@@ -3,9 +3,11 @@
 * Don't put class diagrams in our documentation (is system diagrams of the architecture).
 ## Remember
 Section 9
+```
 QA -> Requirements
 SCenario -> QA
 V -> SC & QA
+```
 * View with at most 5 components
 * View mus be easy to understand
 ## Stakeholders
