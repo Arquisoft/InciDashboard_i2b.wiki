@@ -8,7 +8,7 @@ Gatling testing is mainly used for load and performance testing, as it allows to
 
 If you want to perform any Gatling testing in our application, you need to follow the following steps.
 
-1. Download the tools of Gatling from their official page[here](https://gatling.io/download/)
+1. Download the tools of Gatling from their official page [here](https://gatling.io/download/)
 2. You need to be running your project, for that, see the readme file.
 3. Open your browser -> Configuration -> Advanced configuration -> Proxy Settings -> LAN Configuration(In case of chrome) -> Advanced Settings -> Http: 127.0.0.1 Port: 8000 -> Save and apply
 4. Now you will go to where your gatling files are located and open the Gatling recorder in the /bin folder, in case of windows the .bat file, in case of Linux or Mac, the .sh file.
