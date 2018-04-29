@@ -25,5 +25,8 @@ If you want to perform any Gatling testing in our application, you need to follo
 3. Go to the direction that the command line will suggest to you once it is finished to see the graphs and statistics.
 4. Enjoy!
 
-**NOTE: You can modify the .scala files to add more users at the same time, in the last lines where it says setUp(scn.inject(atOnceUsers(1))).protocols(httpProtocol)**
+**NOTE: You can modify the .scala files to add more users at the same time, in the last lines where it says **
+```
+setUp(scn.inject(atOnceUsers(1))).protocols(httpProtocol)
+```
 
