@@ -8,6 +8,8 @@ Gatling testing is mainly used for load and performance testing, as it allows to
 
 If you want to perform any Gatling testing in our application, you need to follow the following steps.
 
+### Recording
+
 1. Download the tools of Gatling from their official page [here](https://gatling.io/download/)
 2. You need to be running your project, for that, see the readme file.
 3. Open your browser -> Configuration -> Advanced configuration -> Proxy Settings -> LAN Configuration(In case of chrome) -> Advanced Settings -> Http: 127.0.0.1 Port: 8000 -> Save and apply
@@ -15,3 +17,10 @@ If you want to perform any Gatling testing in our application, you need to follo
 5. Make sure you are listening to port 8000.
 6. Set your outgoing proxy to the ip provided in the quickstart terminal of docker. Set also HTTP and HTTPS to 8082.
 7. Now you can start recording! 
+
+### Graphs and statistics
+
+1. Once you have recorded something, go to your /bin folder and execute gatling.bat
+2. If everything is right, it will show you some options, click enter and choose the one you want.
+3. Go to the direction that the command line will suggest to you once it is finished to see the graphs and statistics.
+4. Enjoy!
