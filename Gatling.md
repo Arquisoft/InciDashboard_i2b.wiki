@@ -19,6 +19,7 @@ If you want to perform any Gatling testing in our application, you need to follo
 7. Now you can start recording! 
 
 ### Graphs and statistics
+First of all remove the proxy that you set in the browser in the Recording part.
 
 1. Once you have recorded something, go to your /bin folder and execute gatling.bat
 2. If everything is right, it will show you some options, click enter and choose the one you want.
