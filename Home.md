@@ -13,3 +13,4 @@
 4. [Accesing API keys](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Accessing-Api-Keys)
 5. [Mongo DB](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Mongo-DB)
 6. [Cucumber Testing](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Cucumber-Testing)
+7. [Gatiling](https://github.com/Arquisoft/InciDashboard_i2b/wiki/Gatling)
